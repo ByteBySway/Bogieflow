@@ -108,7 +108,7 @@ These were considered during planning but **cut from Round 1** to ship on time:
 | KiCad PCB layout | Schematic/docs only for R1 |
 | TelemetryPanel chart UI | Cut for time; telemetry still emitted on WS |
 | 10 segments | Reduced to 6 (S1–S6) |
-| Dual-AI parallel build (Cursor + Antigravity) | Integration risk without WS contract first |
+| Dual-AI parallel build (Cursor + AI Assistant) | Integration risk without WS contract first |
 
 ---
 
@@ -730,3 +730,4 @@ From [docs/SUBMISSION.md](SUBMISSION.md) — mark Pass before Unstop upload:
 ---
 
 *Last updated: June 2026 — Bogie Flow v1.0.0 for FAR AWAY 2026 Railways theme.*
+
